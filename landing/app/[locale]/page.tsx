@@ -6,6 +6,7 @@ import AlternateLinks from "@/components/AlternateLinks";
 
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import TrustStrip from "@/components/TrustStrip";
 import Features from "@/components/Features";
 import Products from "@/components/Products";
 import About from "@/components/About";
@@ -82,6 +83,7 @@ export default async function LandingPage({ params }: PageProps) {
       <Header dict={dict} locale={locale} />
       <main id="main-content">
         <Hero dict={dict} locale={locale} />
+        <TrustStrip dict={dict} locale={locale} />
         <Features dict={dict} locale={locale} />
         <Products dict={dict} locale={locale} />
         <About dict={dict} locale={locale} />
